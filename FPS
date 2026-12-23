@@ -1,0 +1,6 @@
+chmod +x bootstrap.sh && ./bootstrap.sh fpsforge
+cd fpsforge
+./gradlew wrapper --gradle-version 8.9
+git remote add origin https://github.com/caiofrutuoso242-stack/fpsforge.git
+git branch -M main
+git push -u origin main
